@@ -1,0 +1,59 @@
+{
+ "title": "Echoes of the Frontier",
+ "tagline": "Where the Wild Still Breathes.",
+ "enter": "Enter the frontier",
+ "world": "World",
+ "map": "Map",
+ "journal": "Journal",
+ "gallery": "Gallery",
+ "mapHint": "Choose a marker on the old survey map.",
+ "discover": "Uncover a secret",
+ "travel": "Ride there",
+ "close": "Close",
+ "footer": "An original fictional frontier.",
+ "noGl": "3D is unavailable on this device. The map and journal still work.",
+ "player": "Music player",
+ "play": "Play",
+ "pause": "Pause",
+ "next": "Next track",
+ "mute": "Mute",
+ "unmute": "Unmute",
+ "volume": "Volume",
+ "progress": "Track position",
+ "track1": "Lantern Road",
+ "track2": "The Last Crossing",
+ "source": "Original synthesized music for this project",
+ "audioError": "Audio could not play. Tap play to retry.",
+ "places": [
+  {
+   "name": "The Great Frontier",
+   "desc": "Snow peaks stand over pine valleys and a river that takes its time.",
+   "story": "The surveyor Ada Quill drew these mountains three times. Each time, she wrote, one more peak was waiting.",
+   "secret": "A brass compass lies under a flat stone. Its needle points home, not north."
+  },
+  {
+   "name": "Dustwood Valley",
+   "desc": "A close pine forest, cold water and pale morning air.",
+   "story": "Trappers say the valley repeats the last word spoken at dusk, so they end each day with a kind one.",
+   "secret": "Three notches on a pine mark a spring that never freezes."
+  },
+  {
+   "name": "Saint Hollow",
+   "desc": "Lanterns, a red saloon and one dusty street.",
+   "story": "Mother Bell keeps a lamp lit for riders who are late. Some of those riders are twenty years late.",
+   "secret": "Under the saloon porch is a letter nobody was brave enough to send."
+  },
+  {
+   "name": "The Forgotten Canyon",
+   "desc": "Red towers of stone, warm light and drifting dust.",
+   "story": "The canyon took the Harlan wagon road in one spring flood and never gave it back.",
+   "secret": "A wagon wheel painted blue shows where the old road began."
+  },
+  {
+   "name": "The Last Crossing",
+   "desc": "Leaning houses, broken planks and a violet evening.",
+   "story": "The ferryman left his supper on the table. The plate is still there, turned over, waiting.",
+   "secret": "The missing plank was not broken. Someone lifted it out."
+  }
+ ]
+}
